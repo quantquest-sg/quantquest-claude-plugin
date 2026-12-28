@@ -13,7 +13,7 @@
   "supportUrl": "https://www.quantquest.sg/contact",
   "privacyPolicyUrl": "https://www.quantquest.sg/privacy",
   "termsOfServiceUrl": "https://www.quantquest.sg/terms",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "financial adviser",
     "client records",
