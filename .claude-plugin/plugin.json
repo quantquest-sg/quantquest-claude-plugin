@@ -1,0 +1,25 @@
+{
+  "name": "quantquest",
+  "displayName": "QuantQuest",
+  "version": "1.0.0",
+  "description": "For financial advisers in Singapore who use QuantQuest: prepare for meetings, review cover, compare quotations, plan retirement and CPF, and keep client files up to date from Claude.",
+  "author": {
+    "name": "Sybil Pte Ltd",
+    "email": "support@quantquest.sg",
+    "url": "https://www.quantquest.sg"
+  },
+  "homepage": "https://www.quantquest.sg/connect-ai",
+  "documentationUrl": "https://www.quantquest.sg/connect-ai",
+  "supportUrl": "https://www.quantquest.sg/contact",
+  "privacyPolicyUrl": "https://www.quantquest.sg/privacy",
+  "termsOfServiceUrl": "https://www.quantquest.sg/terms",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "financial adviser",
+    "client records",
+    "CPF",
+    "insurance",
+    "retirement planning",
+    "Singapore"
+  ]
+}
