@@ -1,7 +1,7 @@
 {
   "name": "quantquest",
   "displayName": "QuantQuest",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "For financial advisers in Singapore who use QuantQuest: prepare for meetings, review cover, compare quotations, plan retirement and CPF, and keep client files up to date from Claude.",
   "author": {
     "name": "Sybil Pte Ltd",
